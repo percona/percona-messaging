@@ -37,6 +37,7 @@
 
 - Industries
   - [Percona for Finance](/industries/finance/messaging.md)
+  - [Percona for Telecommunications](/industries/telecommunications/messaging.md)
 
 - Naming and voice
   - [Canonical naming](/reference/canonical-naming.md)
