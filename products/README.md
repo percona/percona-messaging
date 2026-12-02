@@ -8,7 +8,7 @@ Each product area includes `messaging.md` for canonical product framing. Competi
 
 Current product areas include MySQL, MariaDB, PostgreSQL, MongoDB, key/value workloads (Valkey and Redis siblings under `products/key-value/`), PMM, and Operators.
 
-Industry verticals live in the Industries section, starting with [Percona for Finance](../industries/finance/messaging.md).
+Industry verticals live in the Industries section, starting with [Percona for Finance](../industries/finance/messaging.md) and [Percona for Telecommunications](../industries/telecommunications/messaging.md).
 
 Engine-specific Support, ExpertOps, or Consulting differentiators belong in the relevant product `messaging.md` pillar bullets (what ships in the distribution, what experts cover in production, and customer outcomes). Keep `offerings/` files cross-engine.
 
