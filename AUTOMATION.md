@@ -127,6 +127,8 @@ When **required** impact rules list `must_review` files that you will **not** ed
 
 The workflow [`.github/workflows/impact-slash-commands.yml`](.github/workflows/impact-slash-commands.yml) stores state in a hidden PR comment (`<!-- messaging-impact-waiver-data:v1 -->` + JSON), then re-runs `impact_check.py` and **updates the same checklist comment** as the normal Impact Check. Remove waivers or re-run checks if the diff changes materially. Restrict who can use slash commands by repo role (same as label bypass).
 
+Both slash-command workflows (`impact-slash-commands.yml`, `governance-slash-commands.yml`) run on `issue_comment` with a write-scoped token, including on fork pull requests. They load scripts, Python requirements and JavaScript helpers only from the default branch (`trusted/`), check out the PR head into `pr/` as data for `git diff` and file reads, and set `persist-credentials: false` on every checkout. `scripts/tests/test_privileged_workflows.py` enforces this. Do not run PR-head code in these workflows.
+
 ## Where automation runs in the contributor flow
 
 1. Contributor opens a PR.
