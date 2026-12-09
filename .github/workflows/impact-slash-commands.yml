@@ -67,24 +67,33 @@ jobs:
             core.setOutput("head_ref", pr.data.head.ref);
             core.setOutput("base_ref", pr.data.base.ref);
 
-      - name: Checkout PR head
+      # This job holds a write token, so it never runs code from the pull
+      # request. The scripts, requirements and JS helper below all come from
+      # the default branch. The pull request is fetched as data and diffed,
+      # the same way fork-pr-comments.yml does it.
+      - name: Checkout default branch
         if: steps.parse.outputs.is_command == 'true' && steps.authz.outputs.allowed == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ steps.pr.outputs.head_sha }}
           fetch-depth: 0
+          persist-credentials: false
 
-      - name: Fetch base branch
+      - name: Fetch base branch and pull request commits
         if: steps.parse.outputs.is_command == 'true' && steps.authz.outputs.allowed == 'true'
-        run: git fetch origin "${{ steps.pr.outputs.base_ref }}" --depth=1
+        env:
+          PR_NUMBER: ${{ github.event.issue.number }}
+          BASE_REF: ${{ steps.pr.outputs.base_ref }}
+        run: |
+          git fetch --no-tags origin "$BASE_REF"
+          git fetch --no-tags origin "pull/${PR_NUMBER}/head:pr-head"
 
+      # No pip cache here: a job with a write token should not save a cache
+      # that pull_request runs later restore.
       - name: Set up Python
         if: steps.parse.outputs.is_command == 'true' && steps.authz.outputs.allowed == 'true'
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
-          cache: "pip"
-          cache-dependency-path: ".github/requirements/ci.txt"
 
       - name: Install dependencies
         if: steps.parse.outputs.is_command == 'true' && steps.authz.outputs.allowed == 'true'
@@ -228,10 +237,12 @@ jobs:
 
       - name: Re-run impact check with waivers
         if: steps.parse.outputs.is_command == 'true' && steps.authz.outputs.allowed == 'true'
+        env:
+          BASE_REF: ${{ steps.pr.outputs.base_ref }}
         run: |
           python scripts/impact_check.py \
-            --base "origin/${{ steps.pr.outputs.base_ref }}" \
-            --head "HEAD" \
+            --base "origin/${BASE_REF}" \
+            --head "pr-head" \
             --waiver-file waivers.json \
             --output-json impact-report.json \
             --output-md impact-report.md
@@ -263,12 +274,17 @@ jobs:
 
       - name: Rerun latest Impact Check workflow
         if: steps.parse.outputs.is_command == 'true' && steps.authz.outputs.allowed == 'true'
+        # A fork picks its own branch name, so it is read from env, never
+        # pasted into the script.
+        env:
+          HEAD_SHA: ${{ steps.pr.outputs.head_sha }}
+          HEAD_REF: ${{ steps.pr.outputs.head_ref }}
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const { owner, repo } = context.repo;
-            const headSha = "${{ steps.pr.outputs.head_sha }}";
-            const headRef = "${{ steps.pr.outputs.head_ref }}";
+            const headSha = process.env.HEAD_SHA;
+            const headRef = process.env.HEAD_REF;
 
             const runs = await github.paginate(
               github.rest.actions.listWorkflowRunsForRepo,

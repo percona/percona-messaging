@@ -29,9 +29,11 @@ jobs:
         run: git fetch origin "${{ github.base_ref }}" --depth=1
 
       - name: Write PR body to file
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
         run: |
           mkdir -p .tmp
-          printf '%s' "${{ github.event.pull_request.body }}" > .tmp/pr_body.md
+          printf '%s' "$PR_BODY" > .tmp/pr_body.md
 
       - name: Build governance waiver state from hidden comment
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
