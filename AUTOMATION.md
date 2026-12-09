@@ -51,6 +51,8 @@ Content Governance Checks and Impact Check still run on the pull request. A bran
 
 A fork cannot write that comment. On a fork, those two workflows skip the comment step, so the refused write does not turn the check red. [fork-pr-comments.yml](.github/workflows/fork-pr-comments.yml) runs in this repository, reads the pull request, and posts the same comments. It uses the scripts on the default branch and does not run code from the fork. It starts working after this change is merged to the default branch.
 
+The `/impact-*` and `/governance-*` slash commands work the same way on every pull request, fork or not. They run with a write token, so they check out the default branch, run its scripts against the pull request diff, and never run code from the pull request. A pull request that changes a check script or `.github/requirements/ci.txt` is still checked with the default branch versions until it is merged.
+
 ## Docs What's New monitor (optional)
 
 **Role:** This is a **secondary, catch-all safety net**, not the primary way canonical messaging stays current. Product and GTM should still drive versioned updates through the normal **Product release update** process (release artifacts, owners, and timelines). The monitor exists so that if something ships and **no one files an issue**, we still get a **triage signal** from the official Percona Documentation **What's New** RSS feed (not HTML scraping) before announcements age off the feed.
