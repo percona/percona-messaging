@@ -5,7 +5,7 @@ on:
     paths:
       - "scripts/**"
       - "pytest.ini"
-      - ".github/workflows/scripts-tests.yml"
+      - ".github/workflows/**"
       - ".github/requirements/ci.txt"
 
 permissions:
