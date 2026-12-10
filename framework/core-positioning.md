@@ -16,7 +16,7 @@ Vendor lock-in isn't a neutral business strategy. It quietly transfers control o
 
 Percona is fully bootstrapped and independent. No VC ownership, no licensing agenda, no boardroom pressure to squeeze customers for the next funding round. We built our business on open source because we believe in it, not because it tested well. That independence is what lets us tell you the truth about trade-offs instead of steering you toward whatever's most profitable for us this quarter.
 
-## One company. Every major open source and source available engine.
+## One company. Every major open source and source available engine
 
 No one else supports as many open source and source available databases as Percona does, at this depth, with engineers who actually contribute upstream. Most vendors specialize in one engine and call it a strategy. We support MySQL, MariaDB, PostgreSQL, MongoDB-compatible workloads, Valkey, and Redis, so you get one partner across your entire data estate instead of a different vendor relationship for every database you run.
 
