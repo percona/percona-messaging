@@ -1,12 +1,18 @@
 {
-  "version": 2,
-  "last_reviewed_utc": "2026-07-07T10:05:00Z",
+  "version": 3,
+  "last_reviewed_utc": "2026-12-18T15:15:00Z",
+  "field_notes": {
+    "url": "Case study page on www.percona.com (/customer-story/).",
+    "asset_url": "PDF of the case study on learn.percona.com (HubSpot Files). Refreshed PDFs from Nov 2026 are in /hubfs/Resource/Customer-Story/; older ones are in /hubfs/Case-Studies/. null when no PDF is published.",
+    "status": "adopted_in_messaging: used in messaging copy. candidate: proposed for adoption. not_reviewed: published on percona.com, not yet reviewed for messaging."
+  },
   "case_studies": [
     {
       "id": "bbva",
       "customer": "BBVA",
       "title": "MongoDB workload migration; license cost and lock-in avoidance",
       "url": "https://www.percona.com/customer-story/bbva-migrates-document-oriented-database-nosql-workloads-to-percona-avoiding-license-costs-and-lock-in/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/BBVA.pdf",
       "status": "adopted_in_messaging",
       "products": ["mongodb"],
       "primary_pillar": "cost-optimization",
@@ -24,7 +30,8 @@
       "id": "carpages-ca",
       "customer": "Carpages.ca",
       "title": "Zero-downtime migrations and Kubernetes portability",
-      "url": "https://www.percona.com/about-percona/case-studies/carpagesca",
+      "url": "https://www.percona.com/customer-story/carpages-ca-chose-percona-mysql-software-and-support/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Carpages.pdf",
       "status": "adopted_in_messaging",
       "products": ["mysql", "kubernetes", "pmm"],
       "primary_pillar": "performance-reliability",
@@ -43,7 +50,8 @@
       "id": "leadbyte",
       "customer": "LeadByte",
       "title": "Aurora to Percona XtraDB Cluster migration",
-      "url": "https://www.percona.com/about-percona/case-studies/leadbyte-migrates-from-aws-to-percona",
+      "url": "https://www.percona.com/customer-story/leadbyte-migrates-from-aws-to-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Leadbyte.pdf",
       "status": "adopted_in_messaging",
       "products": ["mysql"],
       "primary_pillar": "cost-optimization",
@@ -63,6 +71,7 @@
       "customer": "Minsait",
       "title": "Tier-one telecom MongoDB migration to Google Cloud",
       "url": "https://www.percona.com/customer-story/minsait-migrates-tier-1-telecoms-customers-to-mongodb-on-google-cloud-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Minsait_Indra-Case-Study.pdf",
       "status": "adopted_in_messaging",
       "products": ["mongodb", "kubernetes"],
       "offerings": ["expertops"],
@@ -83,7 +92,8 @@
       "id": "optimum-instruments",
       "customer": "Optimum Instruments",
       "title": "ExpertOps and PMM reduce downtime and staffing burden",
-      "url": "https://experience.percona.com/case-study/optimum-instruments/",
+      "url": "https://www.percona.com/customer-story/how-optimum-instruments-partnered-with-percona-to-ensure-reliable-data-availability/",
+      "asset_url": null,
       "status": "adopted_in_messaging",
       "products": ["mysql", "pmm"],
       "offerings": ["expertops"],
@@ -100,13 +110,15 @@
         "use-cases-value-pillars/cost-optimization.md",
         "use-cases-value-pillars/performance-reliability.md",
         "offerings/expertops/messaging.md"
-      ]
+      ],
+      "notes": "Also published on the Experience hub: https://experience.percona.com/case-study/optimum-instruments/"
     },
     {
       "id": "protectall",
       "customer": "Protectall",
       "title": "Licensing elimination and unified MySQL + PostgreSQL governance",
-      "url": "https://experience.percona.com/case-study/protectall/",
+      "url": "https://www.percona.com/customer-story/protectall-manages-its-critical-applications-and-data-with-percona/",
+      "asset_url": null,
       "status": "adopted_in_messaging",
       "products": ["mysql", "postgresql", "pmm"],
       "primary_pillar": "cost-optimization",
@@ -118,13 +130,15 @@
       "use_cases": ["licensing", "governance", "multi_database"],
       "canonical_locations": [
         "use-cases-value-pillars/cost-optimization.md"
-      ]
+      ],
+      "notes": "Also published on the Experience hub: https://experience.percona.com/case-study/protectall/"
     },
     {
       "id": "sailthru-zeta",
       "customer": "Sailthru by Zeta",
       "title": "$1M annual savings switching from MongoDB Enterprise to Percona Server for MongoDB",
       "url": "https://www.percona.com/customer-story/sailthru/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Sailthru-by-Zeta.pdf",
       "status": "adopted_in_messaging",
       "products": ["mongodb", "pmm"],
       "offerings": ["expert_consulting"],
@@ -147,6 +161,7 @@
       "customer": "ForeTees",
       "title": "2-4x faster database recovery with Percona ExpertOps",
       "url": "https://www.percona.com/customer-story/foretees-improves-db-recovery-2-4x-with-percona-expertops/",
+      "asset_url": null,
       "status": "adopted_in_messaging",
       "products": ["mariadb", "mysql"],
       "offerings": ["expertops", "expert_consulting"],
@@ -169,6 +184,7 @@
       "customer": "Epsilon",
       "title": "100M+ daily email transactions on Percona XtraDB Cluster and ProxySQL",
       "url": "https://www.percona.com/customer-story/epsilon-supports-100m-daily-emails-with-percona-xtradb-cluster-and-proxysql/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Epsilon.pdf",
       "status": "adopted_in_messaging",
       "products": ["mysql"],
       "offerings": ["expert_support"],
@@ -191,6 +207,7 @@
       "customer": "GoFundMe",
       "title": "MySQL 5.7 to 8.0 migration with minimal downtime and avoided EOL cloud costs",
       "url": "https://www.percona.com/customer-story/gofundme-avoids-downtime-and-extra-cloud-costs-with-percona-mysql-migration/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/GoFundMe.pdf",
       "status": "candidate",
       "products": ["mysql"],
       "offerings": ["expert_consulting"],
@@ -209,6 +226,7 @@
       "customer": "Peak Games",
       "title": "Database efficiency and uptime for millions of daily active users",
       "url": "https://www.percona.com/customer-story/peak-improves-database-efficiency-and-uptime-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Peak_Case-Study.pdf",
       "status": "candidate",
       "products": ["mysql"],
       "offerings": ["expertops"],
@@ -227,6 +245,7 @@
       "customer": "Lookout",
       "title": "70% infrastructure footprint reduction and nearly $500K annual OPEX savings",
       "url": "https://www.percona.com/customer-story/lookout-uses-percona-cloud-expertise-to-reduce-footprint-and-maintain-uptime/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Lookout_Case-Study.pdf",
       "status": "adopted_in_messaging",
       "products": ["pmm"],
       "offerings": ["expertops"],
@@ -250,6 +269,7 @@
       "customer": "Amplifon",
       "title": "Healthcare MySQL migration to AWS Aurora with zero data loss",
       "url": "https://www.percona.com/customer-story/amplifon-completes-mysql-migration-to-aws-aurora-with-percona-database-experts/",
+      "asset_url": null,
       "status": "candidate",
       "products": ["mysql"],
       "offerings": ["expert_consulting"],
@@ -267,7 +287,8 @@
       "id": "kiho",
       "customer": "Kiho",
       "title": "ExpertOps automation and database optimization for field-work platform growth",
-      "url": "https://learn.percona.com/hubfs/Case-Studies/Kiho_Case-Study.pdf",
+      "url": "https://www.percona.com/customer-story/percona-helps-kiho-automate-and-optimize-their-database-to-achieve-peak-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Kiho_Case-Study.pdf",
       "status": "candidate",
       "products": ["mariadb"],
       "offerings": ["expertops"],
@@ -279,7 +300,503 @@
         "Reduced internal team workload during U.S. market expansion"
       ],
       "use_cases": ["staffing", "high_availability", "growth"],
-      "notes": "Registry only for now: percona.com customer-story URL for Kiho currently serves Lookout content (site bug). PDF is the verified source. Lower priority than ForeTees and Peak Games for ExpertOps proof because metrics are qualitative. Consider after Tier 1 adoptions."
+      "notes": "The percona.com page now shows Kiho content (it served Lookout content when first registered; checked fixed 18 Dec 2026). Kiho_Case-Study.pdf matches this story. Kiho Oy's separate fleet-management story is registered as kiho-oy. Lower priority than ForeTees and Peak Games for ExpertOps proof because metrics are qualitative. Consider after Tier 1 adoptions."
+    },
+    {
+      "id": "adresseavisen",
+      "customer": "Adresseavisen",
+      "title": "Adresseavisen Uses Percona Software and Support to Guarantee Peace of Mind",
+      "url": "https://www.percona.com/customer-story/adresseavisen-uses-percona-software-and-support-to-guarantee-peace-of-mind/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Adresseavisen-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "adtech-company",
+      "customer": "Advertising technology company (unnamed)",
+      "title": "How a global advertising technology company supports high-volume AWS database workloads with Percona",
+      "url": "https://www.percona.com/customer-story/how-a-global-advertising-technology-company-supports-high-volume-aws-database-workloads-with-percona/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "aftermarket-auto-parts-alliance",
+      "customer": "Aftermarket Auto Parts Alliance",
+      "title": "Aftermarket Auto Parts Alliance Uses Percona ExpertOps to Ensure Database Scaling, High Availability, and Security",
+      "url": "https://www.percona.com/customer-story/aftermarket-auto-parts-alliance-uses-percona-expertops-to-ensure-database-scaling-high-availability-and-security/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/AAPA_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "agent511",
+      "customer": "AGENT511",
+      "title": "AGENT511 Uses Percona to Architect and Support Critical Municipal Database Infrastructure",
+      "url": "https://www.percona.com/customer-story/agent511-uses-percona-to-architect-and-support-critical-municipal-database-infrastructure/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Agent511-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "apollo-interactive",
+      "customer": "Apollo Interactive",
+      "title": "Apollo Interactive Picks Percona For Managed Database Services",
+      "url": "https://www.percona.com/customer-story/apollo-interactive-picks-percona-for-managed-database-services/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "appsuite",
+      "customer": "Appsuite",
+      "title": "Appsuite Turns to Percona for Scalability and Support to Drive Business Expansion",
+      "url": "https://www.percona.com/customer-story/appsuite-turns-to-percona-for-scalability-and-support-to-drive-business-expansion/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Appsuite_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "bigbasket",
+      "customer": "bigbasket",
+      "title": "bigbasket Cuts AWS Database Costs by 33% with Percona ExpertOps",
+      "url": "https://www.percona.com/customer-story/bigbasket-cuts-aws-database-costs-by-33-with-percona-expertops/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/BigBasket.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "blablacar",
+      "customer": "BlaBlaCar",
+      "title": "BlaBlaCar Chooses Percona To Help Keep the Engines Revving",
+      "url": "https://www.percona.com/customer-story/blablacar-chooses-percona-to-help-keep-the-engines-revving/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/BlaBlaCar.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "bold-commerce",
+      "customer": "Bold Commerce",
+      "title": "Bold Commerce Achieves Retailer Checkout Growth with Percona",
+      "url": "https://www.percona.com/customer-story/bold-commerce-achieves-retailer-checkout-growth-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Bold-Innovations-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "boxycharm",
+      "customer": "BoxyCharm",
+      "title": "Percona ExpertOps Provides BoxyCharm with a 24x7x365 Engineering Team",
+      "url": "https://www.percona.com/customer-story/percona-expertops-provides-boxycharm-with-a-24x7x365-engineering-team/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/BoxyCharm_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "bukalapak",
+      "customer": "Bukalapak",
+      "title": "Diverse Percona database expertise and software helped Bukalapak scale securely",
+      "url": "https://www.percona.com/customer-story/diverse-percona-database-expertise-and-software-helped-bukalapak-scale-securely/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Bukalapak_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "choice-home-warranty",
+      "customer": "Choice Home Warranty",
+      "title": "Choice Home Warranty Achieves Availability and Performance Goals with Percona",
+      "url": "https://www.percona.com/customer-story/choice-home-warranty-achieves-availability-and-performance-goals-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Choice-Home-Warranty-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "civo",
+      "customer": "Civo",
+      "title": "Civo Relies On Percona For Kubernetes-based Database as a Service Launch",
+      "url": "https://www.percona.com/customer-story/civo-relies-on-percona-for-kubernetes-based-database-as-a-service-launch/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Civo.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "cloudbolt",
+      "customer": "CloudBolt",
+      "title": "Percona Expert Support Helps CloudBolt Deliver Superior Customer Service",
+      "url": "https://www.percona.com/customer-story/percona-expert-support-helps-cloudbolt-deliver-superior-customer-service/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Cloudbolt_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "couponcabin",
+      "customer": "CouponCabin",
+      "title": "CouponCabin Balances Operational Performance And Responsibility Through Partnership With Percona For PostgreSQL Migration And Managed Services",
+      "url": "https://www.percona.com/customer-story/couponcabin-balances-operational-performance-and-responsibility-through-partnership-with-percona-for-postgresql-migration-and-managed-services/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/CouponCabin.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "cyberfuel",
+      "customer": "Cyberfuel",
+      "title": "Percona Provided Cyberfuel With a High Availability Database Solution and Advanced Support",
+      "url": "https://www.percona.com/customer-story/percona-provided-cyberfuel-with-a-high-availability-database-solution-and-advanced-support/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Cyberfuel_Case-Study.F.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "everymatrix",
+      "customer": "EveryMatrix",
+      "title": "EveryMatrix Bets On Percona For Database Performance and Support",
+      "url": "https://www.percona.com/customer-story/everymatrix-bets-on-percona-for-database-performance-and-support/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "grab",
+      "customer": "Grab",
+      "title": "Grab Uses Percona to Optimize Application Performance",
+      "url": "https://www.percona.com/customer-story/grab-uses-percona-to-optimize-application-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Grab_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "hbmsu",
+      "customer": "Hamdan Bin Mohammed Smart University (HBMSU)",
+      "title": "HBMSU Uses Percona to Actively Manage Their AWS Aurora Database Environment",
+      "url": "https://www.percona.com/customer-story/hbmsu-uses-percona-to-actively-manage-their-aws-aurora-database-environment/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/HBMSU_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "irembo",
+      "customer": "Irembo",
+      "title": "Irembo Builds Digital Government Services With Percona",
+      "url": "https://www.percona.com/customer-story/irembo-builds-digital-government-services-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Irembo.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "kiho-oy",
+      "customer": "Kiho Oy",
+      "title": "Kiho Drives Data Performance With Managed Services From Percona",
+      "url": "https://www.percona.com/customer-story/kiho-drives-data-performance-with-managed-services-from-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Kiho_Oy-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "komet-sales",
+      "customer": "Komet Sales",
+      "title": "Percona Provides a Fresh Take on Database Performance: It’s the Sweet Smell of Success for Komet Sales",
+      "url": "https://www.percona.com/customer-story/percona-provides-a-fresh-take-on-database-performance-its-the-sweet-smell-of-success-for-komet-sales/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/KometSales-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "layer7",
+      "customer": "Layer7",
+      "title": "Layer7 Teams with Percona to Help Clients Enhance Customer Interactions",
+      "url": "https://www.percona.com/customer-story/layer7-teams-with-percona-to-help-clients-enhance-customer-interactions/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "life-science-manufacturer",
+      "customer": "Life science manufacturer (unnamed)",
+      "title": "How a Life Science Manufacturer Modernized database provisioning and operations with PostgreSQL on Kubernetes",
+      "url": "https://www.percona.com/customer-story/how-a-life-science-manufacturer-modernized-database-provisioning-and-operations-with-postgresql-on-kubernetes/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "macallister-machinery",
+      "customer": "MacAllister Machinery",
+      "title": "An excellent support experience gave MacAllister Machinery the confidence to choose MySQL Software from Percona",
+      "url": "https://www.percona.com/customer-story/an-excellent-support-experience-gave-macallister-machinery-the-confidence-to-choose-mysql-software-from-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/MacAllister_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "madwire",
+      "customer": "Madwire",
+      "title": "Madwire® Achieves Performance Assurance for Amazon RDS Aurora Through Percona Database Audit and Consultancy Services",
+      "url": "https://www.percona.com/customer-story/madwire-achieves-performance-assurance-for-amazon-rds-aurora-through-percona-database-audit-and-consultancy-services/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Madwire-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "maths-circle",
+      "customer": "Maths Circle",
+      "title": "Maths Circle Turns to Percona Consulting to Ensure Database Performance and a Great Customer Experience",
+      "url": "https://www.percona.com/customer-story/maths-circle-turns-to-percona-consulting-to-ensure-database-performance-and-a-great-customer-experience/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Math%20Circle_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "mec",
+      "customer": "MEC",
+      "title": "Percona’s Exceptional MySQL Support Enables MEC to Meet Future Business Demand and Scale with Confidence",
+      "url": "https://www.percona.com/customer-story/perconas-exceptional-mysql-support-enables-mec-to-meet-future-business-demand-and-scale-with-confidence/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "merchant-warrior",
+      "customer": "Merchant Warrior",
+      "title": "Merchant Warrior Counts on Percona for Critical Availability",
+      "url": "https://www.percona.com/customer-story/merchant-warrior-counts-on-percona-for-critical-availability/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Merchant-Warrior.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "munzee",
+      "customer": "Munzee",
+      "title": "Percona Helps Munzee Achieve Peak Database Performance",
+      "url": "https://www.percona.com/customer-story/percona-helps-munzee-achieve-peak-database-performance/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "myfms",
+      "customer": "MyFMS (Micpoint)",
+      "title": "Sovereign by Design: Eleven Years of MyFMS and Percona",
+      "url": "https://www.percona.com/customer-story/sovereign-by-design-eleven-years-of-myfms-and-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/MyFMS.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "otto-office",
+      "customer": "Otto Office",
+      "title": "Leading German Retailer Experiences Added Stability and Performance with Percona MySQL Software and Support",
+      "url": "https://www.percona.com/customer-story/otto-office-added-stability-and-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Otto-Office.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "pagerduty",
+      "customer": "PagerDuty",
+      "title": "Companies Rely on PagerDuty. PagerDuty Relies on Percona",
+      "url": "https://www.percona.com/customer-story/companies-rely-on-pagerduty-pagerduty-relies-on-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/PagerDuty.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "pagerduty-mysql-cluster",
+      "customer": "PagerDuty",
+      "title": "PagerDuty Relies on Percona for Its MySQL Cluster in the Cloud",
+      "url": "https://www.percona.com/customer-story/pagerduty-relies-on-percona-for-its-mysql-cluster-in-the-cloud/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "paper-st-media",
+      "customer": "Paper St. Media",
+      "title": "Paper St. Media Escapes a Vendor Lock That Was Blocking Its MySQL Upgrade",
+      "url": "https://www.percona.com/customer-story/paper-st-media-escapes-a-vendor-lock-that-was-blocking-its-mysql-upgrade/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Paper-St-Media.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "passportal",
+      "customer": "Passportal",
+      "title": "Passportal and Percona Help Guarantee Uptime in an AWS Environment",
+      "url": "https://www.percona.com/customer-story/passportal-and-percona-help-guarantee-uptime-in-an-aws-environment/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Passportal_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "patreon",
+      "customer": "Patreon",
+      "title": "Patreon Dramatically Reduces Database Management Costs",
+      "url": "https://www.percona.com/customer-story/patreon-dramatically-reduces-database-management-costs/",
+      "asset_url": "https://learn.percona.com/hubfs/Collateral/Case_Studies/Patreon-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "phoneburner",
+      "customer": "PhoneBurner",
+      "title": "PhoneBurner Calls Percona For Database Managed Services",
+      "url": "https://www.percona.com/customer-story/phoneburner-calls-percona-for-database-managed-services/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "pivotal",
+      "customer": "Pivotal",
+      "title": "Percona Expertise Provides Backup for Pivotal’s MySQL Data Service",
+      "url": "https://www.percona.com/customer-story/percona-expertise-provides-backup-for-pivotals-mysql-data-service/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Pivotal-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "priceshape",
+      "customer": "PriceShape",
+      "title": "Off Atlas, Onto a Platform That Scales: PriceShape’s 6.6 TB Move to Percona MongoDB",
+      "url": "https://www.percona.com/customer-story/off-atlas-onto-a-platform-that-scales-priceshapes-6-6-tb-move-to-percona-mongodb/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/PriceShape.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "property-ca",
+      "customer": "Property.ca",
+      "title": "Percona and Property.ca Deliver the Right Database Performance Moves for Buyers and Agents",
+      "url": "https://www.percona.com/customer-story/percona-and-property-ca-deliver-the-right-database-performance-moves-for-buyers-and-agents/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Property.ca-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "raptor",
+      "customer": "Raptor",
+      "title": "Raptor Scales a Mission-Critical School Safety Platform with Percona",
+      "url": "https://www.percona.com/customer-story/raptor-scales-a-mission-critical-school-safety-platform-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Raptor.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "recip-e",
+      "customer": "Recip-e",
+      "title": "Recip-e Improves Electronic Healthcare System Performance with Proximus and Percona",
+      "url": "https://www.percona.com/customer-story/recip-e-improves-electronic-healthcare-system-performance-with-proximus-and-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Recip-e_Case-Study.TB.V3.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "santevet-group",
+      "customer": "Santévet Group",
+      "title": "Santévet Group Upgraded MySQL on Its Own Terms, with Under 5 Minutes of Database Downtime",
+      "url": "https://www.percona.com/customer-story/santevet-group-upgraded-mysql-on-its-own-terms-with-under-5-minutes-of-database-downtime/",
+      "asset_url": null,
+      "status": "not_reviewed"
+    },
+    {
+      "id": "sciencelogic",
+      "customer": "ScienceLogic",
+      "title": "ScienceLogic Relies on Percona SQL Expertise to Achieve Exceptional Database Performance",
+      "url": "https://www.percona.com/customer-story/sciencelogic-relies-on-percona-sql-expertise-to-achieve-exceptional-database-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/ScienceLogic_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "softswiss",
+      "customer": "SOFTSWISS",
+      "title": "iGaming Company SOFTSWISS Bets on Percona and Wins",
+      "url": "https://www.percona.com/customer-story/igaming-company-softswiss-bets-on-percona-and-wins/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/SOFTSWISS.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "solera",
+      "customer": "Solera",
+      "title": "Percona Expert Support Reduces Solera’s Costs and Improves Database Performance",
+      "url": "https://www.percona.com/customer-story/percona-expert-support-reduces-soleras-costs-and-improves-database-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Solera.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "sumtotal",
+      "customer": "SumTotal Systems",
+      "title": "Percona Helps SumTotal Systems Optimize a Busy MySQL Database to Ensure Uptime and Maintain Performance",
+      "url": "https://www.percona.com/customer-story/percona-helps-sumtotal-systems-optimize-a-busy-mysql-database-to-ensure-uptime-and-maintain-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/SumTotal-Case-Study.TB.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "taboola",
+      "customer": "Taboola",
+      "title": "Case study Taboola Turns to Percona to Ensure High Performance and Global Scalability",
+      "url": "https://www.percona.com/customer-story/case-study-taboola-turns-to-percona-to-ensure-high-performance-and-global-scalability/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Taboola_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "tango-telecom",
+      "customer": "Tango Telecom",
+      "title": "Percona Provides Database Solutions and Support, Allowing Tango Telecom to Focus on Core Business",
+      "url": "https://www.percona.com/customer-story/percona-provides-database-solutions-and-support-allowing-tango-telecom-to-focus-on-core-business/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Tango-Telecom_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "telecom-messaging-provider",
+      "customer": "Telecom messaging provider (unnamed)",
+      "title": "How a Leading Telecom Messaging Provider Modernized Enterprise Messaging with Percona",
+      "url": "https://www.percona.com/customer-story/how-a-leading-telecom-messaging-provider-modernized-enterprise-messaging-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Telecom-Partner.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "british-library",
+      "customer": "The British Library",
+      "title": "Percona Supports The British Library’s MongoDB Databases, Reducing Costs and Improving Efficiency",
+      "url": "https://www.percona.com/customer-story/percona-supports-the-british-librarys-mongodb-databases-reducing-costs-and-improving-efficiency/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/The-British-Library.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "the-conqueror-challenges",
+      "customer": "The Conqueror Challenges",
+      "title": "The Conqueror Challenges Handles 20x Traffic Spikes with Percona",
+      "url": "https://www.percona.com/customer-story/the-conqueror-challenges-handles-20x-traffic-spikes-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Conqueror-Challenges.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "time-to-pet",
+      "customer": "Time To Pet",
+      "title": "Time To Pet Chooses Percona’s Market-Leading MySQL Support and Consulting Expertise",
+      "url": "https://www.percona.com/customer-story/time-to-pet-chooses-perconas-market-leading-mysql-support-and-consulting-expertise/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Time-to-Pet_Case-Study.TB.V2.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "timesheets-com",
+      "customer": "Timesheets.com",
+      "title": "Timesheets.com Counts On Percona For Database Management",
+      "url": "https://www.percona.com/customer-story/timesheets-com-counts-on-percona-for-database-management/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Timesheets.com.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "trend-micro",
+      "customer": "Trend Micro GIS",
+      "title": "Percona Provides Trend Micro GIS with Exceptional Ongoing Database Support",
+      "url": "https://www.percona.com/customer-story/percona-provides-trend-micro-gis-with-exceptional-ongoing-database-support/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/TrendMicro_Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "trinity-logistics",
+      "customer": "Trinity Logistics",
+      "title": "Trinity Logistics drives MySQL migration and data improvements with Percona",
+      "url": "https://www.percona.com/customer-story/trinity-logistics-drives-mysql-migration-and-data-improvements-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Trinity-Logistics-Case-Study.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "tukaiz",
+      "customer": "Tukaiz",
+      "title": "Tukaiz Relies on Percona",
+      "url": "https://www.percona.com/customer-story/tukaiz-relies-on-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Collateral/Case_Studies/Case_Study_Tukaiz.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "turk-telekom",
+      "customer": "Türk Telekom",
+      "title": "Türk Telekom Delivers PostgreSQL With Percona",
+      "url": "https://www.percona.com/customer-story/turk-telekom-delivers-postgresql-with-percona/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Turk-Telecom.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "verendus",
+      "customer": "Verendus",
+      "title": "Verendus Uses Percona Support to Troubleshoot Tricky Database Issues",
+      "url": "https://www.percona.com/customer-story/verendus-uses-percona-support-to-troubleshoot-tricky-database-issues/",
+      "asset_url": "https://learn.percona.com/hubfs/Case-Studies/Verendus_Case-Study.TB.V3.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "yahoo-japan",
+      "customer": "Yahoo! Japan",
+      "title": "Yahoo! Japan Selects Percona For Achieving Master High Availability",
+      "url": "https://www.percona.com/customer-story/yahoo-japan-selects-percona-for-achieving-master-high-availability/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Yahoo-Japan.pdf",
+      "status": "not_reviewed"
+    },
+    {
+      "id": "zoho",
+      "customer": "Zoho",
+      "title": "Percona Expert Support Provides Zoho With Stable Database Performance",
+      "url": "https://www.percona.com/customer-story/percona-expert-support-provides-zoho-with-stable-database-performance/",
+      "asset_url": "https://learn.percona.com/hubfs/Resource/Customer-Story/Zoho.pdf",
+      "status": "not_reviewed"
     }
   ]
 }
